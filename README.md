@@ -215,7 +215,8 @@
 </tr> 
 <tr>
 <td>
-<img alt="Spotify" width="200px" height="270px" src="https://spotify-github-profile.kittinanx.com/api/view?uid=kvu4ahl9l16159mr6p9d1tsdo&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false"/>
+ <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=kvu4ahl9l16159mr6p9d1tsdo&redirect=true">
+    <img alt="Spotify" width="200px" height="270px" src="https://spotify-github-profile.kittinanx.com/api/view?uid=kvu4ahl9l16159mr6p9d1tsdo&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&v=2">
 </td>
 <td>
 <img alt="Spotify recently played" width="200px" height="270px" src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=kvu4ahl9l16159mr6p9d1tsdo"/>
